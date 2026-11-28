@@ -1,0 +1,560 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><!-- لازم يتنفّذ قبل أول رسم: لو الزائر شاف البريلودر في الجلسة دي،
+         أو مفعّل تقليل الحركة، الصفحة تفتح على طول من غير أي ومضة. --><script>
+      (function () {
+        var skip = false;
+        try { skip = !!sessionStorage.getItem('pm-intro'); } catch (e) {}
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) skip = true;
+        document.documentElement.classList.add(skip ? 'intro-off' : 'intro-on');
+      })();
+    </script><!-- قياس: بيسجّل أزمنة الفريمات من أول فريم في الصفحة ولحظة
+         شيل البريلودر. ديف بس — مش موجود في البيلد. --><title>Planet Motion</title><meta name="description" content="Mohamed — motion designer and video editor in Banha, Egypt. Motion graphics, logo animation, social campaigns, and AI-finished work."><link rel="canonical" href="https://mohamed22184.github.io/"><!-- اللينك لما يتبعت: صورة ونص بدل لينك عريان --><meta property="og:type" content="website"><meta property="og:site_name" content="Planet Motion"><meta property="og:title" content="Planet Motion"><meta property="og:description" content="Mohamed — motion designer and video editor in Banha, Egypt. Motion graphics, logo animation, social campaigns, and AI-finished work."><meta property="og:url" content="https://mohamed22184.github.io/"><meta property="og:image" content="https://mohamed22184.github.io/og.jpg"><meta property="og:image:width" content="800"><meta property="og:image:height" content="420"><meta name="twitter:card" content="summary_large_image"><!-- الخطوط متنزّلة على الموقع (شوف src/styles/fonts.css).
+         الـpreload للاتنين اللي بيظهروا في أول فريم بس — أي خط زيادة
+         هنا بيزاحم الموارد المهمة بدل ما يسرّعها. --><link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/cabinet-grotesk-700.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/geist-mono-latin.woff2"><!-- من غير جافاسكريبت مفيش حاجة تشيل البريلودر، فكان هيغطي الموقع --><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/logo/planet-blender.png"><meta name="theme-color" content="#140F0D"><noscript><style>.intro { display: none !important; }</style></noscript><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.DXqcZz58.js"></script><style>@keyframes astroFadeInOut{0%{opacity:1}to{opacity:0}}@keyframes astroFadeIn{0%{opacity:0;mix-blend-mode:plus-lighter}to{opacity:1;mix-blend-mode:plus-lighter}}@keyframes astroFadeOut{0%{opacity:1;mix-blend-mode:plus-lighter}to{opacity:0;mix-blend-mode:plus-lighter}}@keyframes astroSlideFromRight{0%{transform:translate(100%)}}@keyframes astroSlideFromLeft{0%{transform:translate(-100%)}}@keyframes astroSlideToRight{to{transform:translate(100%)}}@keyframes astroSlideToLeft{to{transform:translate(-100%)}}@media (prefers-reduced-motion){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*),[data-astro-transition-scope]{animation:none!important}}.astro-route-announcer{clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;width:1px;height:1px;position:absolute;top:0;left:0;overflow:hidden}
+</style><link rel="stylesheet" href="/_astro/index.BHWwdhTN.css"><link rel="stylesheet" href="/_astro/global.BKafYEab.css"><style>[data-astro-transition-scope="astro-v5paxn7m-1"] { view-transition-name: card-dragon; }@layer astro { ::view-transition-old(card-dragon) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-dragon) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-dragon) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-dragon) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-1"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-1"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-1"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-1"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-1"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-2"] { view-transition-name: card-founding-day; }@layer astro { ::view-transition-old(card-founding-day) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-founding-day) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-founding-day) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-founding-day) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-2"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-2"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-2"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-3"] { view-transition-name: card-faya; }@layer astro { ::view-transition-old(card-faya) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-faya) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-faya) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-faya) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-3"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-3"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-3"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-3"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-3"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-3"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-3"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-3"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-4"] { view-transition-name: card-teryana; }@layer astro { ::view-transition-old(card-teryana) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-teryana) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-teryana) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-teryana) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-4"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-4"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-4"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-4"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-4"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-5"] { view-transition-name: card-likemoon; }@layer astro { ::view-transition-old(card-likemoon) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-likemoon) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-likemoon) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-likemoon) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-5"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-5"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-5"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-5"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-5"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-5"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-5"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-5"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-6"] { view-transition-name: card-iasst-saudi; }@layer astro { ::view-transition-old(card-iasst-saudi) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-iasst-saudi) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-iasst-saudi) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-iasst-saudi) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-6"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-6"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-6"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-6"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-6"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-6"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-6"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-6"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-7"] { view-transition-name: card-ai-interior-01; }@layer astro { ::view-transition-old(card-ai-interior-01) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-ai-interior-01) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-ai-interior-01) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-ai-interior-01) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-7"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-7"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-7"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-7"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-7"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-7"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-7"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-7"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-8"] { view-transition-name: card-ai-interior-02; }@layer astro { ::view-transition-old(card-ai-interior-02) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-ai-interior-02) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-ai-interior-02) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-ai-interior-02) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-8"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-8"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-8"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-8"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-8"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-8"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-8"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-8"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-9"] { view-transition-name: card-ai-interior-03; }@layer astro { ::view-transition-old(card-ai-interior-03) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-ai-interior-03) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-ai-interior-03) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-ai-interior-03) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-9"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-9"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-9"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-9"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-9"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-9"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-9"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-9"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-10"] { view-transition-name: card-iasst-event; }@layer astro { ::view-transition-old(card-iasst-event) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-iasst-event) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-iasst-event) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-iasst-event) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-10"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-10"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-10"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-10"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-10"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-10"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-10"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-10"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-11"] { view-transition-name: card-malaz; }@layer astro { ::view-transition-old(card-malaz) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-malaz) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-malaz) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-malaz) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-11"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-11"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-11"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-11"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-11"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-11"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-11"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-11"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-12"] { view-transition-name: card-barq; }@layer astro { ::view-transition-old(card-barq) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-barq) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-barq) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-barq) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-12"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-12"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-12"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-12"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-12"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-12"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-12"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-12"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-13"] { view-transition-name: card-joint-clinic; }@layer astro { ::view-transition-old(card-joint-clinic) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-joint-clinic) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-joint-clinic) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-joint-clinic) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-13"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-13"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-13"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-13"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-13"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-13"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-13"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-13"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-14"] { view-transition-name: card-about; }@layer astro { ::view-transition-old(card-about) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-about) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-about) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-about) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-14"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-14"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-14"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-14"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-14"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-14"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-14"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-14"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style><style>[data-astro-transition-scope="astro-v5paxn7m-15"] { view-transition-name: card-contact; }@layer astro { ::view-transition-old(card-contact) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }::view-transition-new(card-contact) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back]::view-transition-old(card-contact) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back]::view-transition-new(card-contact) { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-15"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-15"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-15"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-15"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-v5paxn7m-15"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-v5paxn7m-15"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeOut; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-v5paxn7m-15"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-v5paxn7m-15"] { 
+	animation-duration: 180ms;
+	animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1);
+	animation-fill-mode: both;
+	animation-name: astroFadeIn; }</style></head><body><!-- بيفضل في مكانه وقت تبديل الصفحة، وإلا كان هيختفي في نص المسح --><a class="skip" href="#main">Skip to content</a><!-- ===== المينيو =====
+         شاشة كاملة، والهوفر على القسم بيشغّل لوب منه في الخلفية.
+         موجودة في الـlayout فبتشتغل في كل الصفحات — وده بيحل كمان
+         إن الصفحات الداخلية مكنش ليها طريق غير الرجوع للرئيسية. --><button class="menu-btn mono" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn-t">Menu</span><span class="menu-bars" aria-hidden="true"><i></i><i></i></span></button><div class="menu" id="menu" aria-hidden="true"><video class="menu-bg" id="menuBg" muted loop playsinline preload="none"></video><div class="menu-veil"></div><nav class="menu-nav" aria-label="Sections"><ul><li><a href="/#reel" data-sec="reel" data-loop><span class="mono n">01</span><span class="menu-line"><span>Featured</span></span><span class="mono m">Dragon</span></a></li><li><a href="/#motion" data-sec="motion" data-loop><span class="mono n">02</span><span class="menu-line"><span>Motion</span></span><span class="mono m">05 films</span></a></li><li><a href="/#ai" data-sec="ai" data-loop><span class="mono n">03</span><span class="menu-line"><span>AI</span></span><span class="mono m">03 pieces</span></a></li><li><a href="/#edit" data-sec="edit" data-loop><span class="mono n">04</span><span class="menu-line"><span>Edit</span></span><span class="mono m">04 cuts</span></a></li><li><a href="/about" data-sec="about" data-loop><span class="mono n">05</span><span class="menu-line"><span>About</span></span><span class="mono m">Banha · Egypt</span></a></li><li><a href="/contact" data-sec="contact" data-loop><span class="mono n">06</span><span class="menu-line"><span>Contact</span></span><span class="mono m">Let&#39;s talk</span></a></li></ul></nav><div class="menu-foot mono"><span><svg class="mk" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="5.6" fill="currentColor"></circle><ellipse cx="12" cy="12" rx="10" ry="3.5" transform="rotate(-22 12 12)" fill="none" stroke="currentColor" stroke-width="1.6"></ellipse></svg> Planet Motion · Available</span><a href="mailto:mohamed22184@gmail.com">mohamed22184@gmail.com</a></div></div><div data-astro-transition-persist="wipe" class="wipe" id="wipe" aria-hidden="true"></div><div class="intro" id="intro" aria-hidden="true"><div class="intro-stage"><!-- علامة الكوكب بترسم نفسها. الكاميرا هي اللي بتلف حوالين
+     الكوكب: الحزام بيبدأ شبه خط (شايفينه من مستوى مداره)
+     وبيتفتّح لحد ميله الطبيعي — والنص البعيد منه مخفي ورا
+     الكرة، فالترتيب نفسه بيدي عمق. مفيش فلتر SVG على حاجة
+     بتتحرك؛ الكل تدرّجات + تمويه CSS على الكرة بس. --><svg class="intro-planet" viewBox="-100 -100 200 200" aria-hidden="true" focusable="false"><defs><clipPath id="ip-globe"><circle r="42"></circle></clipPath><radialGradient id="ip-body" cx="34%" cy="26%" r="78%"><stop offset="0%" stop-color="#B06A3C"></stop><stop offset="42%" stop-color="#6E3C24"></stop><stop offset="78%" stop-color="#3A2018"></stop><stop offset="100%" stop-color="#180F0C"></stop></radialGradient><radialGradient id="ip-shade" cx="32%" cy="24%" r="82%"><stop offset="0%" stop-color="#FFFFFF" stop-opacity=".10"></stop><stop offset="46%" stop-color="#140F0D" stop-opacity="0"></stop><stop offset="100%" stop-color="#0B0706" stop-opacity=".88"></stop></radialGradient><linearGradient id="ip-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#E8A06A" stop-opacity=".75"></stop><stop offset="45%" stop-color="#E8A06A" stop-opacity="0"></stop></linearGradient></defs><!-- النص البعيد من الحزام — بيتخفي ورا الكرة --><g class="ip-tilt"><path class="ip-belt" id="ipFar" d="M -76 0 A 76 27 0 0 1 76 0"></path></g><g class="ip-globe" id="ipGlobe"><g clip-path="url(#ip-globe)" transform="rotate(-22)"><circle r="42" fill="url(#ip-body)"></circle><g opacity=".5"><ellipse cy="-24" rx="42" ry="6" fill="#2A1712"></ellipse><ellipse cy="-9" rx="42" ry="4" fill="#C2561B"></ellipse><ellipse cy="4" rx="42" ry="7" fill="#2A1712"></ellipse><ellipse cy="20" rx="42" ry="5" fill="#3E2723"></ellipse></g><ellipse cx="-12" cy="9" rx="9" ry="4.5" fill="#E65100" opacity=".8"></ellipse><circle r="42" fill="url(#ip-shade)"></circle></g><circle r="41.2" fill="none" stroke="url(#ip-rim)" stroke-width="1.6"></circle></g><!-- النص القريب فوق الكرة، ومعاه رأس تشغيل بيلفّ المدار --><g class="ip-tilt"><path class="ip-belt" id="ipNear" d="M 76 0 A 76 27 0 0 1 -76 0"></path><path class="ip-play" id="ipPlay" d="M 76 0 A 76 27 0 0 1 -76 0"></path></g></svg><span class="intro-name mono" id="introName">Planet Motion</span></div><span class="intro-tc mono" id="introTc">00:00:00:00</span><span class="intro-bar" id="introBar"></span></div><nav class="index" aria-label="All work" data-astro-cid-lcdefpme><h2 class="index-h mono" data-astro-cid-lcdefpme>Work index</h2><ul data-astro-cid-lcdefpme><li data-astro-cid-lcdefpme><span class="index-sec mono" data-astro-cid-lcdefpme>Featured</span><ul data-astro-cid-lcdefpme><li data-astro-cid-lcdefpme><a href="/work/dragon" data-astro-cid-lcdefpme>Dragon<span class="mono" data-astro-cid-lcdefpme>Dragon · Motion design</span></a></li></ul></li><li data-astro-cid-lcdefpme><span class="index-sec mono" data-astro-cid-lcdefpme>Motion</span><ul data-astro-cid-lcdefpme><li data-astro-cid-lcdefpme><a href="/work/founding-day" data-astro-cid-lcdefpme>Founding Day<span class="mono" data-astro-cid-lcdefpme>Motion design</span></a></li><li data-astro-cid-lcdefpme><a href="/work/faya" data-astro-cid-lcdefpme>Faya<span class="mono" data-astro-cid-lcdefpme>Faya · Motion design</span></a></li><li data-astro-cid-lcdefpme><a href="/work/teryana" data-astro-cid-lcdefpme>Teryana<span class="mono" data-astro-cid-lcdefpme>Teryana · Motion design</span></a></li><li data-astro-cid-lcdefpme><a href="/work/likemoon" data-astro-cid-lcdefpme>Likemoon<span class="mono" data-astro-cid-lcdefpme>Likemoon · Motion design</span></a></li><li data-astro-cid-lcdefpme><a href="/work/iasst-saudi" data-astro-cid-lcdefpme>IASST — Now in Saudi<span class="mono" data-astro-cid-lcdefpme>IASST · Motion design</span></a></li></ul></li><li data-astro-cid-lcdefpme><span class="index-sec mono" data-astro-cid-lcdefpme>AI</span><ul data-astro-cid-lcdefpme><li data-astro-cid-lcdefpme><a href="/work/ai-interior-01" data-astro-cid-lcdefpme>AI Interior 01<span class="mono" data-astro-cid-lcdefpme>AI visuals · Edit</span></a></li><li data-astro-cid-lcdefpme><a href="/work/ai-interior-02" data-astro-cid-lcdefpme>AI Interior 02<span class="mono" data-astro-cid-lcdefpme>AI visuals · Edit</span></a></li><li data-astro-cid-lcdefpme><a href="/work/ai-interior-03" data-astro-cid-lcdefpme>AI Interior 03<span class="mono" data-astro-cid-lcdefpme>AI visuals · Edit</span></a></li></ul></li><li data-astro-cid-lcdefpme><span class="index-sec mono" data-astro-cid-lcdefpme>Edit</span><ul data-astro-cid-lcdefpme><li data-astro-cid-lcdefpme><a href="/work/iasst-event" data-astro-cid-lcdefpme>IASST Event<span class="mono" data-astro-cid-lcdefpme>IASST · Edit</span></a></li><li data-astro-cid-lcdefpme><a href="/work/malaz" data-astro-cid-lcdefpme>Malaz<span class="mono" data-astro-cid-lcdefpme>Malaz · Edit</span></a></li><li data-astro-cid-lcdefpme><a href="/work/barq" data-astro-cid-lcdefpme>Barq<span class="mono" data-astro-cid-lcdefpme>Barq · Edit</span></a></li><li data-astro-cid-lcdefpme><a href="/work/joint-clinic" data-astro-cid-lcdefpme>Joint Clinic<span class="mono" data-astro-cid-lcdefpme>Joint Clinic · Edit</span></a></li></ul></li><li data-astro-cid-lcdefpme><span class="index-sec mono" data-astro-cid-lcdefpme>About</span><ul data-astro-cid-lcdefpme><li data-astro-cid-lcdefpme><a href="/about" data-astro-cid-lcdefpme>About<span class="mono" data-astro-cid-lcdefpme></span></a></li></ul></li><li data-astro-cid-lcdefpme><span class="index-sec mono" data-astro-cid-lcdefpme>Contact</span><ul data-astro-cid-lcdefpme><li data-astro-cid-lcdefpme><a href="/contact" data-astro-cid-lcdefpme>Contact<span class="mono" data-astro-cid-lcdefpme></span></a></li></ul></li></ul></nav><div class="frame" aria-hidden="true" data-astro-cid-lcdefpme><i class="c tl" data-astro-cid-lcdefpme></i><i class="c tr" data-astro-cid-lcdefpme></i><i class="c bl" data-astro-cid-lcdefpme></i><i class="c br" data-astro-cid-lcdefpme></i></div><nav class="scrub" id="scrub" aria-hidden="true" data-astro-cid-lcdefpme><div class="scrub-track" id="scrubTrack" data-astro-cid-lcdefpme><span class="scrub-prog" id="scrubProg" data-astro-cid-lcdefpme></span><button class="scrub-tick" type="button" data-go="2" data-meta="Dragon" style="left:28.57142857142857%" aria-label="Featured" data-astro-cid-lcdefpme><i data-astro-cid-lcdefpme></i></button><button class="scrub-tick" type="button" data-go="3" data-meta="05 films" style="left:42.857142857142854%" aria-label="Motion" data-astro-cid-lcdefpme><i data-astro-cid-lcdefpme></i></button><button class="scrub-tick" type="button" data-go="4" data-meta="03 pieces" style="left:57.14285714285714%" aria-label="AI" data-astro-cid-lcdefpme><i data-astro-cid-lcdefpme></i></button><button class="scrub-tick" type="button" data-go="5" data-meta="04 cuts" style="left:71.42857142857143%" aria-label="Edit" data-astro-cid-lcdefpme><i data-astro-cid-lcdefpme></i></button><button class="scrub-tick" type="button" data-go="6" data-meta="Banha · Egypt" style="left:85.71428571428571%" aria-label="About" data-astro-cid-lcdefpme><i data-astro-cid-lcdefpme></i></button><button class="scrub-tick" type="button" data-go="7" data-meta="Let's talk" style="left:100%" aria-label="Contact" data-astro-cid-lcdefpme><i data-astro-cid-lcdefpme></i></button><span class="scrub-head" id="scrubHead" data-astro-cid-lcdefpme></span></div><div class="scrub-label" id="scrubLabel" data-astro-cid-lcdefpme><span class="n mono" id="scrubN" data-astro-cid-lcdefpme>01</span><span class="t" id="scrubT" data-astro-cid-lcdefpme>Featured</span><span class="m mono" id="scrubM" data-astro-cid-lcdefpme>Dragon</span></div></nav><section class="stage" id="main" tabindex="-1" aria-hidden="true" data-astro-cid-lcdefpme><div class="scene" data-astro-cid-lcdefpme><div class="world" id="world" data-astro-cid-lcdefpme><i class="mote" data-x="-2000" data-y="-1300" data-z="-120" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1267" data-y="-843" data-z="-431" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-534" data-y="-386" data-z="-742" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="199" data-y="71" data-z="-1053" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="932" data-y="528" data-z="-1364" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="1665" data-y="985" data-z="-1675" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1602" data-y="1442" data-z="-1986" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-869" data-y="1899" data-z="-2297" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-136" data-y="-844" data-z="-2608" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="597" data-y="-387" data-z="-2919" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="1330" data-y="70" data-z="-3230" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1937" data-y="527" data-z="-141" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1204" data-y="984" data-z="-452" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-471" data-y="1441" data-z="-763" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="262" data-y="1898" data-z="-1074" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="995" data-y="-845" data-z="-1385" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="1728" data-y="-388" data-z="-1696" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1539" data-y="69" data-z="-2007" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-806" data-y="526" data-z="-2318" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-73" data-y="983" data-z="-2629" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="660" data-y="1440" data-z="-2940" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="1393" data-y="1897" data-z="-3251" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1874" data-y="-846" data-z="-162" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1141" data-y="-389" data-z="-473" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-408" data-y="68" data-z="-784" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="325" data-y="525" data-z="-1095" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="1058" data-y="982" data-z="-1406" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="1791" data-y="1439" data-z="-1717" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1476" data-y="1896" data-z="-2028" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-743" data-y="-847" data-z="-2339" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-10" data-y="-390" data-z="-2650" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="723" data-y="67" data-z="-2961" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="1456" data-y="524" data-z="-3272" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1811" data-y="981" data-z="-183" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1078" data-y="1438" data-z="-494" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-345" data-y="1895" data-z="-805" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="388" data-y="-848" data-z="-1116" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="1121" data-y="-391" data-z="-1427" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="1854" data-y="66" data-z="-1738" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1413" data-y="523" data-z="-2049" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-680" data-y="980" data-z="-2360" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="53" data-y="1437" data-z="-2671" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="786" data-y="1894" data-z="-2982" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><i class="mote" data-x="1519" data-y="-849" data-z="-3293" style="width:2px;height:2px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1748" data-y="-392" data-z="-204" style="width:3px;height:3px" data-astro-cid-lcdefpme></i><i class="mote" data-x="-1015" data-y="65" data-z="-515" style="width:1px;height:1px" data-astro-cid-lcdefpme></i><a class="card" href="/work/dragon" data-sec="0" data-x="0" data-y="0" data-z="-250" data-w="250" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-1" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/dragon.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>00:34</span></div></a><a class="card" href="/work/founding-day" data-sec="1" data-x="-1710" data-y="-820" data-z="-1000" data-w="470" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-2" class="thumb" style="aspect-ratio:16 / 9" data-astro-cid-lcdefpme><img class="p" src="/posters/founding-day.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>16/9</span><span class="dur mono" data-astro-cid-lcdefpme>01:19</span></div></a><a class="card" href="/work/faya" data-sec="1" data-x="-1310" data-y="-905" data-z="-1260" data-w="130" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-3" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/faya.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>00:27</span></div></a><a class="card" href="/work/teryana" data-sec="1" data-x="-1305" data-y="-640" data-z="-1050" data-w="130" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-4" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/teryana.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>00:40</span></div></a><a class="card" href="/work/likemoon" data-sec="1" data-x="-1655" data-y="-485" data-z="-1310" data-w="140" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-5" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/likemoon.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>00:20</span></div></a><a class="card" href="/work/iasst-saudi" data-sec="1" data-x="-1450" data-y="-420" data-z="-1460" data-w="125" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-6" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/iasst-saudi.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>00:58</span></div></a><a class="card" href="/work/ai-interior-01" data-sec="2" data-x="1670" data-y="-810" data-z="-1420" data-w="200" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-7" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/ai-interior-01.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>00:30</span></div></a><a class="card" href="/work/ai-interior-02" data-sec="2" data-x="1380" data-y="-740" data-z="-1640" data-w="140" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-8" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/ai-interior-02.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>00:25</span></div></a><a class="card" href="/work/ai-interior-03" data-sec="2" data-x="1815" data-y="-485" data-z="-1540" data-w="140" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-9" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/ai-interior-03.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>00:32</span></div></a><a class="card" href="/work/iasst-event" data-sec="3" data-x="-1830" data-y="505" data-z="-810" data-w="450" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-10" class="thumb" style="aspect-ratio:16 / 9" data-astro-cid-lcdefpme><img class="p" src="/posters/iasst-event.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>16/9</span><span class="dur mono" data-astro-cid-lcdefpme>00:43</span></div></a><a class="card" href="/work/malaz" data-sec="3" data-x="-1370" data-y="435" data-z="-1070" data-w="130" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-11" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/malaz.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>01:31</span></div></a><a class="card" href="/work/barq" data-sec="3" data-x="-1450" data-y="755" data-z="-860" data-w="130" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-12" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/barq.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>01:22</span></div></a><a class="card" href="/work/joint-clinic" data-sec="3" data-x="-1785" data-y="835" data-z="-1190" data-w="140" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-13" class="thumb" style="aspect-ratio:9 / 16" data-astro-cid-lcdefpme><img class="p" src="/posters/joint-clinic.jpg" alt="" loading="lazy" decoding="async" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>9/16</span><span class="dur mono" data-astro-cid-lcdefpme>01:12</span></div></a><a class="card" href="/about" data-sec="4" data-x="1720" data-y="620" data-z="-2000" data-w="430" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-14" class="thumb" style="aspect-ratio:1 / 1" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>1/1</span><span class="dur mono" data-astro-cid-lcdefpme></span></div></a><a class="card" href="/contact" data-sec="5" data-x="0" data-y="1250" data-z="-2400" data-w="500" tabindex="-1" data-astro-cid-lcdefpme><div data-astro-transition-scope="astro-v5paxn7m-15" class="thumb" style="aspect-ratio:16 / 9" data-astro-cid-lcdefpme><span class="ar mono" data-astro-cid-lcdefpme>16/9</span><span class="dur mono" data-astro-cid-lcdefpme></span></div></a></div><div class="vignette" data-astro-cid-lcdefpme></div></div><!-- ===== شريط اللقطات ===== --></section><div class="foot" data-astro-cid-lcdefpme><span class="foot-l mono" data-astro-cid-lcdefpme><svg class="mk" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="5.6" fill="currentColor"></circle><ellipse cx="12" cy="12" rx="10" ry="3.5" transform="rotate(-22 12 12)" fill="none" stroke="currentColor" stroke-width="1.6"></ellipse></svg> Planet Motion<em data-astro-cid-lcdefpme> · Available</em></span><span class="foot-r mono" data-astro-cid-lcdefpme><span id="tc" data-astro-cid-lcdefpme>00:00:00:00</span></span></div><section class="after wrap" data-astro-cid-lcdefpme><h2 data-reveal data-astro-cid-lcdefpme><span class="line-mask" data-astro-cid-lcdefpme><span data-astro-cid-lcdefpme>Selected work</span></span></h2><p class="lede" dir="rtl" data-astro-cid-lcdefpme>الصفحة بتكمّل طبيعي بعد ما الكاميرا تخلص رحلتها.</p></section><script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.BIrlYLqY.js"></script></body></html><script type="module" src="/_astro/index.astro_astro_type_script_index_0_lang.Cbv0A9td.js"></script>
